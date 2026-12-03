@@ -10,6 +10,7 @@
 [![GitHub Forks](https://img.shields.io/github/forks/hackersandslackers/flask-blueprint-tutorial.svg?style=flat-square&colorA=4c566a&logo=GitHub&colorB=ebcb8b)](https://github.com/hackersandslackers/flask-blueprint-tutorial/network)
 
 ![Flask Blueprint Tutorial](./.github/img/flaskblueprints@2x.jpg?raw=true)
+[![Try it live](https://repospin.dev/badge.svg)](https://repospin.dev/r/hackersandslackers/flask-blueprint-tutorial)
 
 Structure your Flask apps in a scalable and intelligent way using Blueprints.
 
