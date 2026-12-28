@@ -249,18 +249,23 @@ files = [
 
 [[package]]
 name = "lesscpy"
-version = "0.15.1"
+version = "0.16.1"
 description = "Python LESS compiler"
 optional = false
 python-versions = "*"
 groups = ["main"]
 files = [
-    {file = "lesscpy-0.15.1-py2.py3-none-any.whl", hash = "sha256:8d26e58ed4812b345c2896daea435a28cb3182f87ae3391157085255d4c37dff"},
-    {file = "lesscpy-0.15.1.tar.gz", hash = "sha256:1045d17a98f688646ca758dff254e6e9c03745648e051a081b0395c3b77c824c"},
+    {file = "lesscpy-0.16.1-py3-none-any.whl", hash = "sha256:7a708754f43462656aa8961d1767f19b3931e0eb94eee162ea9318c599ccb401"},
+    {file = "lesscpy-0.16.1.tar.gz", hash = "sha256:2891bc2ed02c3a98daa3eefdd9f0999783278e84447965ea25a22970602521de"},
 ]
 
 [package.dependencies]
 ply = "*"
+
+[package.extras]
+release = ["build", "twine"]
+test = ["coverage", "flake8", "pytest", "ruff"]
+tox = ["tox"]
 
 [[package]]
 name = "markupsafe"
